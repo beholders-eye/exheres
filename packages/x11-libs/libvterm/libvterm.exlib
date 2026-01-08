@@ -1,7 +1,7 @@
 # Copyright 2015 Jonathan Dahan <jonathan@jonathan.is>
 # Distributed under the terms of the GNU General Public License v2
 
-require github [ user=neovim ]
+require github [ user=neovim rev=7c72294d84ce20da4c27362dbd7fa4b08cfc91da ]
 
 SUMMARY="Experimental libvterm fork for neovim, for terminal emulation"
 HOMEPAGE="http://www.leonerd.org.uk/code/libvterm"
